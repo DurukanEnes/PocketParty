@@ -43,9 +43,11 @@ Details and alternatives: [`docs/DECISION_LOG.md`](docs/DECISION_LOG.md).
 | [Project Overview](docs/PROJECT_OVERVIEW.md) | Vision, audience, competitors, confirmed vs open |
 | [Decision Log](docs/DECISION_LOG.md) | Every product and technical decision with alternatives |
 | [Development Roadmap](docs/DEVELOPMENT_ROADMAP.md) | Phases, deliverables, risks, acceptance criteria (draft) |
+| [Product Requirements](docs/PRD.md) | User stories with acceptance criteria, non-functional targets |
+| [Contributing](CONTRIBUTING.md) | Workflow, pull requests, definition of done |
 | `docs/research/` | Spike reports and measurements |
 
-Coming as decisions are finalized: `PRD.md`, `TECHNICAL_ARCHITECTURE.md`, `GAME_DESIGN.md`, `UI_UX.md`.
+Coming as decisions are finalized: `TECHNICAL_ARCHITECTURE.md`, `GAME_DESIGN.md`, `UI_UX.md`.
 
 ## Roadmap at a glance
 

@@ -19,3 +19,5 @@ explicitly approves the architecture and starts development.
 - Verify technical claims against current official documentation or a spike; store spike results in `docs/research/`.
 - Prefer simple, maintainable solutions. Rule of two: extract frameworks only after two real games need them.
 - This is a proprietary, commercial project: do not add open-source licenses.
+- Never add AI co-author or attribution lines (e.g. `Co-Authored-By: Claude`) to commits or pull requests.
+- Follow the workflow and definition of done in `CONTRIBUTING.md`; requirements live in `docs/PRD.md`.
