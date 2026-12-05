@@ -45,16 +45,11 @@ Goal: a collection of **short, accessible, competitive and genuinely funny** par
 - Crash-free sessions, disconnect rate.
 - Store rating; later, revenue metrics depending on the monetization model.
 
-## 5. Non-functional requirements (initial targets, to be validated in Phase 0)
+## 5. Requirements
 
-| Area | Target |
-|---|---|
-| Input latency | p95 phone input → visible reaction on screen ≤ 120 ms on typical home Wi-Fi / 4G |
-| Sensor rate | ≥ 50 Hz in browser, ≥ 100 Hz in native app |
-| Join | ≤ 30 s for a first-time browser player, incl. iOS motion permission |
-| Resilience | A player can lock the phone or lose Wi-Fi for ≤ 60 s and rejoin into the same seat |
-| Devices | iOS Safari (recent 2 major versions), Android Chrome (recent), PocketParty app on iOS/Android; host on Chrome/Safari/Edge desktop, iPad, Android tablet |
-| Privacy | No accounts in the MVP; collect the minimum; GDPR-compliant analytics |
+User stories with acceptance criteria and the full table of non-functional requirements
+(latency, devices, reconnection, privacy, …) live in [`PRD.md`](PRD.md). Headline targets:
+input latency p95 ≤ 120 ms, join ≤ 30 s, seat held 60 s on disconnect, no accounts in the MVP.
 
 ## 6. Safety & accessibility (mandatory)
 
@@ -101,7 +96,8 @@ Goal: a collection of **short, accessible, competitive and genuinely funny** par
 | `docs/PROJECT_OVERVIEW.md` | Started |
 | `docs/DECISION_LOG.md` | Started |
 | `docs/DEVELOPMENT_ROADMAP.md` | Draft |
-| `docs/PRD.md` | After audience/monetization questions |
+| `docs/PRD.md` | Requirements drafted; audience/monetization sections after next question round |
+| `CONTRIBUTING.md` | Workflow and definition of done |
 | `docs/TECHNICAL_ARCHITECTURE.md` | After proposed tech decisions are accepted |
 | `docs/GAME_DESIGN.md` | After the game-concept round |
 | `docs/UI_UX.md` | After the game-concept round |
